@@ -510,7 +510,7 @@ const UserPage: React.FC = () => {
                   onClick={() => setShowUserModal(false)}
                   className="px-6 py-3 border border-slate-300 text-slate-700 rounded-lg hover:bg-slate-100/50 transition-all duration-300 font-medium text-sm"
                 >
-                  Close
+                  Close.
                 </button>
               </div>
             </div>
